@@ -105,7 +105,7 @@ erDiagram
 
 ## Running locally
 
-Requires Python 3.10+. An OpenAI API key is only needed for recommendations; everything else works without one.
+Requires Python 3.11+. An OpenAI API key is only needed for recommendations; everything else works without one.
 
 ```bash
 git clone https://github.com/EricValentino/Manga-Tracker-.git
@@ -128,7 +128,7 @@ pytest -q          # API, client and parsing tests
 ruff check . && ruff format --check .
 ```
 
-The suite runs against an in-memory SQLite database, and AniList and OpenAI are replaced with fakes, so it is fast and needs no network or API key. It covers CRUD paths, input validation, `404`/`409`/`502`/`503` handling, cascade deletion, LLM output parsing, and AniList error mapping. GitHub Actions runs lint and tests on Python 3.10 and 3.12 for every push and pull request.
+The suite runs against an in-memory SQLite database, and AniList and OpenAI are replaced with fakes, so it is fast and needs no network or API key. It covers CRUD paths, input validation, `404`/`409`/`502`/`503` handling, cascade deletion, LLM output parsing, and AniList error mapping. GitHub Actions runs lint and tests on Python 3.11 and 3.12 for every push and pull request.
 
 ## Project structure
 
